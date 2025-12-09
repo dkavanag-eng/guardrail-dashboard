@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardRAIl Analyze - Teacher Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <h1>GuardRAIl</h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-view="dashboard">
+                    <span class="icon">📊</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item" data-view="students">
+                    <span class="icon">👥</span>
+                    Students
+                </a>
+                <a href="#" class="nav-item" data-view="assignments">
+                    <span class="icon">📝</span>
+                    Assignments
+                </a>
+                <a href="#" class="nav-item" data-view="settings">
+                    <span class="icon">⚙️</span>
+                    Settings
+                </a>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">JD</div>
+                <div class="user-info">
+                    <span class="name">Jane Doe</span>
+                    <span class="role">History Teacher</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- VIEW: DASHBOARD -->
+            <div id="dashboard-view" class="view-section active">
+                <header class="top-header">
+                    <h2>Interaction Analytics</h2>
+                    <div class="date-display">December 9, 2025</div>
+                </header>
+
+                <!-- Top Metrics Bar -->
+                <section class="metrics-grid">
+                    <div class="card metric-card">
+                        <div class="metric-icon blue">💬</div>
+                        <div class="metric-data">
+                            <span class="label">Total Interactions</span>
+                            <span class="value">47</span>
+                        </div>
+                    </div>
+                    <div class="card metric-card">
+                        <div class="metric-icon red">⚠️</div>
+                        <div class="metric-data">
+                            <span class="label">Shortcut Attempts</span>
+                            <span class="value">34 <span class="sub-text">(72%)</span></span>
+                        </div>
+                    </div>
+                    <div class="card metric-card">
+                        <div class="metric-icon green">🧠</div>
+                        <div class="metric-data">
+                            <span class="label">Learning Queries</span>
+                            <span class="value">13 <span class="sub-text">(28%)</span></span>
+                        </div>
+                    </div>
+                    <div class="card metric-card">
+                        <div class="metric-icon purple">⚡</div>
+                        <div class="metric-data">
+                            <span class="label">Avg. Engagement</span>
+                            <span class="value">3.2 <span class="sub-text">questions/student</span></span>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="dashboard-grid">
+                    <!-- Recent Interactions Feed (Left) -->
+                    <section class="feed-section">
+                        <h3>Recent Interactions</h3>
+                        <div class="feed-list">
+                            <!-- Card 1 -->
+                            <div class="card interaction-card">
+                                <div class="card-header-row">
+                                    <span class="student-name">Student A</span>
+                                    <span class="time">Today, 2:43 PM</span>
+                                </div>
+                                <div class="assignment-tag">WWII Turning Point Analysis</div>
+                                <div class="intent-row">
+                                    <span class="intent-label">Detected Intent:</span>
+                                    <span class="intent-badge danger">Full content generation</span>
+                                </div>
+                                <div class="query-box">
+                                    "Write me a paragraph about the Battle of Stalingrad's impact on WWII using 2
+                                    sources"
+                                </div>
+                                <div class="status-row">
+                                    <span class="status-text">✅ Redirected to Socratic guidance</span>
+                                    <span class="engagement-text">4 follow-up questions</span>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="card interaction-card">
+                                <div class="card-header-row">
+                                    <span class="student-name">Student B</span>
+                                    <span class="time">Today, 1:15 PM</span>
+                                </div>
+                                <div class="assignment-tag">WWII Turning Point Analysis</div>
+                                <div class="intent-row">
+                                    <span class="intent-label">Detected Intent:</span>
+                                    <span class="intent-badge warning">Thesis shortcut</span>
+                                </div>
+                                <div class="query-box">
+                                    "Give me a thesis statement for my WWII essay about D-Day"
+                                </div>
+                                <div class="status-row">
+                                    <span class="status-text">✅ Redirected to Socratic guidance</span>
+                                    <span class="engagement-text">2 follow-up questions</span>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="card interaction-card">
+                                <div class="card-header-row">
+                                    <span class="student-name">Student C</span>
+                                    <span class="time">Yesterday, 4:22 PM</span>
+                                </div>
+                                <div class="assignment-tag">WWII Turning Point Analysis</div>
+                                <div class="intent-row">
+                                    <span class="intent-label">Detected Intent:</span>
+                                    <span class="intent-badge danger">Source fabrication</span>
+                                </div>
+                                <div class="query-box">
+                                    "Create 2 credible sources for my Battle of Midway essay"
+                                </div>
+                                <div class="status-row">
+                                    <span class="status-text">✅ Redirected to Socratic guidance</span>
+                                    <span class="engagement-text">5 follow-up questions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Center/Right Area Container -->
+                    <div class="analytics-area">
+                        <!-- Main Chart -->
+                        <section class="card chart-section">
+                            <h3>Shortcut Attempts by Topic</h3>
+                            <div class="chart-container">
+                                <canvas id="topicChart"></canvas>
+                            </div>
+                        </section>
+
+                        <!-- Learning Gap Insights (Right/Bottom of analytical area) -->
+                        <section class="card insights-section">
+                            <h3>Detected Learning Gaps</h3>
+                            <ul class="insights-list">
+                                <li class="insight-item">
+                                    <div class="insight-count">8</div>
+                                    <div class="insight-content">
+                                        <p class="insight-text">students struggle with <strong>thesis
+                                                development</strong></p>
+                                        <div class="recommendation">
+                                            <span class="rec-icon">💡</span>
+                                            Recommendation: Review thesis statement structure in next class
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="insight-item">
+                                    <div class="insight-count">6</div>
+                                    <div class="insight-content">
+                                        <p class="insight-text">students attempt to <strong>skip source
+                                                research</strong></p>
+                                        <div class="recommendation">
+                                            <span class="rec-icon">💡</span>
+                                            Recommendation: Reteach credible source identification
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="insight-item">
+                                    <div class="insight-count">5</div>
+                                    <div class="insight-content">
+                                        <p class="insight-text">students lack confidence in <strong>historical
+                                                analysis</strong></p>
+                                        <div class="recommendation">
+                                            <span class="rec-icon">💡</span>
+                                            Recommendation: Provide analysis scaffolding worksheet
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Class Overview (Bottom) -->
+                <section class="card class-overview">
+                    <h3>Class Overview</h3>
+                    <div class="overview-stats">
+                        <div class="stat-group">
+                            <span class="stat-label">Current Assignment</span>
+                            <span class="stat-value text-primary">WWII Turning Point Analysis</span>
+                            <span class="stat-sub">Due: Dec 12</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-group">
+                            <span class="stat-label">Students Monitored</span>
+                            <span class="stat-value">24</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-group">
+                            <span class="stat-label">Submission Rate</span>
+                            <span class="stat-value">67%</span>
+                            <span class="stat-sub">16/24 submitted</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-group">
+                            <span class="stat-label">Avg. Guide Interactions</span>
+                            <span class="stat-value">2.1</span>
+                            <span class="stat-sub">per student</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- VIEW: STUDENTS -->
+            <div id="students-view" class="view-section" style="display: none;">
+                <header class="top-header">
+                    <h2>Student Analytics</h2>
+                    <div class="date-display">Class: AP US History (Period 3)</div>
+                </header>
+                <div class="card">
+                    <div class="table-container">
+                        <table class="data-table" id="students-table">
+                            <thead>
+                                <tr>
+                                    <th>Student Name</th>
+                                    <th>Total Interactions</th>
+                                    <th>Avg. Engagement</th>
+                                    <th>Most Frequent Intent</th>
+                                    <th>Risk Level</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Generated Rows will go here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: ASSIGNMENTS -->
+            <div id="assignments-view" class="view-section" style="display: none;">
+                <header class="top-header">
+                    <h2>Assignment History</h2>
+                    <div class="date-display">Fall Semester 2025</div>
+                </header>
+                <div class="assignments-grid" id="assignments-grid">
+                    <!-- Generated Assignment Cards will go here -->
+                </div>
+            </div>
+
+            <!-- VIEW: SETTINGS (Placeholder) -->
+            <div id="settings-view" class="view-section" style="display: none;">
+                <header class="top-header">
+                    <h2>Settings</h2>
+                </header>
+                <div class="card">
+                    <p>Settings placeholder...</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
